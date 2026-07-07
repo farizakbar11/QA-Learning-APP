@@ -1,0 +1,6 @@
+{
+  "name": "Belajar QA Academy",
+  "description": "Platform belajar Quality Assurance (QA) terstruktur dari pemula hingga mahir, dengan kuis interaktif, simulasi proyek nyata offline, dan pelacakan progres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
